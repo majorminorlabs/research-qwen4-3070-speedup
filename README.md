@@ -57,6 +57,10 @@ python3 run_round05_verify.py --ctx 65536 --label reproduction-64k-mtp2 --mode m
 
 Use new labels to avoid overwriting evidence. The runners launch native processes and can consume most GPU and host memory.
 
+## Graphics
+
+Run `python3 scripts/graphics.py` with Matplotlib and NumPy installed to regenerate the three charts and social card. The renderer uses the CUDA Recipes palette and frame, with bundled Anton and IBM Plex Mono fonts. Their OFL notices are in `scripts/fonts/`. SVG text is outlined so the exported graphics keep the same typography on other machines.
+
 ## Distribution
 
 User-specific paths were normalized, machine names and GPU adapter identifiers were anonymized, and internal review instructions and unrelated system inventories were removed. Timings, prompts and model hashes are preserved. See `SANITIZATION.md`. Original captures remain privately archived; sanitized logs are not byte-identical to those captures.

@@ -4,7 +4,7 @@
   "authoring_effort": "high",
   "authoring_interface": "Claude Code CLI",
   "editorial_review": "claims, units, captions and raw-record medians checked",
-  "graphics": "3 PNG and 3 SVG charts generated from evidence",
+  "graphics": "Three charts and a social card use the CUDA Recipes palette, Anton headings, IBM Plex Mono labels and ruled frame.",
   "validation": {
     "files_checked": 705,
     "private_identifier_findings": 0,
