@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "Please cite the article and versioned evidence when using this study."
-title: "Placement, MTP and KV quantization for Qwen4-35B-A3B on an 8 GB RTX 3070"
+title: "Taking Qwen4-35B-A3B from 10 to 30 tok/s on an 8 GB RTX 3070"
 authors:
   - name: "MAJOR//minor Labs"
 version: "1.0.0"
