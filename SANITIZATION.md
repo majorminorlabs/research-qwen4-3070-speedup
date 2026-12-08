@@ -8,4 +8,4 @@ The public distribution retains experiment evidence, runner code and upstream at
 - System inventories and source-search transcripts were excluded. Binaries, virtual environments, vendored repositories and model weights are not distributed.
 - Prompts, measurements, failures, engine/model identifiers, credits and scientific limitations were retained. A script recomputes headline medians from request records.
 
-Saved command paths are normalized examples. Original captures remain in a separate private archive. No GitHub remote is configured: the source workspace had no Git history and no matching repository was found in the connected account.
+Saved command paths are normalized examples. Original captures remain in a separate private archive. The source workspace had no Git history. This distribution starts a new, sanitized history under `majorminorlabs/research-qwen4-3070-speedup`.

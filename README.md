@@ -2,6 +2,8 @@
 
 An inference-speed study on one RTX 3070 8 GB, Ryzen 7 3700X and 32 GB host RAM under Windows/WSL2, conducted December 7–8, 2026. Tested weights: Unsloth Qwen4-35B-A3B UD-IQ4_XS GGUF.
 
+[Read the article](https://majorminor.xyz/research/qwen4-3070-speedup) · [Versioned release](https://github.com/majorminorlabs/research-qwen4-3070-speedup/releases/tag/v1.0.0)
+
 ## Results
 
 | Configuration | 64K decode tok/s | 128K decode tok/s |
