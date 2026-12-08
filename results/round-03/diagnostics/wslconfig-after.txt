@@ -1,0 +1,9 @@
+Applied on 2026-12-07:
+[wsl2]
+memory=28GB
+dnsProxy=true
+
+Executed: wsl.exe --shutdown
+Confirmed after restart:
+MemTotal: 28739448 kB
+free -h: total 27Gi, available 26Gi

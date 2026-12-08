@@ -1,0 +1,32 @@
+[strata] 2026-12-07 23:51:38 engine started: /workspace/qwen4-3070-speedup/results/round-04-atomic/engine/atomic-engine-0.1.66-linux-x86_64-cuda13/strata-poly --serve --model /opt/qwen4/qwen4/UD-IQ4_XS/Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf --max-context 131072 --kv fp16 --lookup 0 --ple-io mmap --conversation-cache-mib 0 --window 1 --threads 8 --vram-reserve-mib 512 --no-draft
+Qwen4 CUDA: graphs=0 attention=0 pass=0 mix=0 q5_bf16=0 qfuse=0 group=0
+strata-poly: Qwen4 PLE mmap, 10986 MiB, embedded MTP off
+strata-poly: STRATA_GDN_MMA: prefill through chunked GDN MMA; decode and snapshots unchanged
+strata-poly: STRATA_FATTN: prompt attention through llama.cpp's flash-attention kernel (STRATA_FATTN=0 turns it off)
+strata-poly: STRATA_FDEC: decode attention through the tensor-core decode kernel from 4,096 tokens of context (STRATA_FDEC=0 turns it off)
+Qwen4 CUDA: built-in Qwen4 expert profile (IQ2 calibration)
+strata-poly: the 8049 experts outside VRAM in 12.9 GiB of pinned memory in 16.4 s
+strata-poly: a token's experts the card lacks: 152.1 MiB by the profile, 49.92 ms at 3.2 GB/s; routed on the host, 40 round trips of 69 us, 2.75 ms: routed on the host
+strata-poly: loaded in 22.3 s; 2492 of 10240 routed experts in VRAM (4.0 GiB), 8 CPU threads
+strata-poly: ready for requests (context 131072); an engine that waits for one uses no CPU
+strata-poly: VRAM pressure guard: dxgi=0/0 MiB cuda_free=510 MiB -> arena=4032 MiB vpool=0 MiB released=0 MiB
+strata-poly: the expert cache 2492 -> 2477 experts (3.94 GiB) for the VRAM free now, 536 MiB left
+strata serve: prompt 27 tokens = 0 reused + 27 read in 2334 ms (11.6 tok/s), 16 generated in 1208 ms (13.2 tok/s)
+strata-poly: VRAM pressure guard: dxgi=0/0 MiB cuda_free=430 MiB -> arena=4032 MiB vpool=0 MiB released=0 MiB
+strata serve: prompt 96 tokens = 0 reused + 96 read in 4888 ms (19.6 tok/s), 256 generated in 14421 ms (17.8 tok/s)
+strata serve: prompt 96 tokens = 95 reused + 1 read in 33 ms (30.4 tok/s), 256 generated in 11032 ms (23.2 tok/s)
+strata serve: prompt 96 tokens = 95 reused + 1 read in 81 ms (12.3 tok/s), 256 generated in 10037 ms (25.5 tok/s)
+strata-poly: VRAM pressure guard: dxgi=0/0 MiB cuda_free=430 MiB -> arena=4032 MiB vpool=0 MiB released=0 MiB
+strata serve: prompt 174 tokens = 0 reused + 174 read in 1792 ms (97.1 tok/s), 256 generated in 11351 ms (22.6 tok/s)
+strata serve: prompt 174 tokens = 173 reused + 1 read in 36 ms (27.4 tok/s), 256 generated in 9580 ms (26.7 tok/s)
+strata serve: prompt 174 tokens = 173 reused + 1 read in 79 ms (12.6 tok/s), 256 generated in 8901 ms (28.8 tok/s)
+strata-poly: VRAM pressure guard: dxgi=0/0 MiB cuda_free=430 MiB -> arena=4032 MiB vpool=0 MiB released=0 MiB
+strata serve: prompt 293 tokens = 0 reused + 293 read in 1851 ms (158.3 tok/s), 26 generated in 1367 ms (19.0 tok/s)
+strata serve: prompt 293 tokens = 292 reused + 1 read in 38 ms (26.3 tok/s), 26 generated in 1072 ms (24.3 tok/s)
+strata serve: prompt 293 tokens = 292 reused + 1 read in 46 ms (21.6 tok/s), 30 generated in 1244 ms (24.1 tok/s)
+strata-poly: VRAM pressure guard: dxgi=0/0 MiB cuda_free=430 MiB -> arena=4032 MiB vpool=0 MiB released=0 MiB
+strata serve: prompt 254 tokens = 0 reused + 254 read in 1431 ms (177.5 tok/s), 76 generated in 2585 ms (29.4 tok/s)
+strata serve: prompt 254 tokens = 253 reused + 1 read in 31 ms (32.0 tok/s), 76 generated in 2682 ms (28.3 tok/s)
+strata serve: prompt 254 tokens = 253 reused + 1 read in 30 ms (33.0 tok/s), 76 generated in 2606 ms (29.2 tok/s)
+strata-poly: 1626 of 2478 prompt tokens were not read again (65.6%); 0 conversations parked in 0 MiB, 0 pushed out; 534 MiB of VRAM free at the end
+strata-poly: the engine ends (exit code 0)

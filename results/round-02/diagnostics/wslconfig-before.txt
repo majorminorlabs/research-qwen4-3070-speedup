@@ -1,0 +1,11 @@
+Current %USERPROFILE%\\.wslconfig before round-02:
+[wsl2]
+memory=24GB
+dnsProxy=true
+
+Proposed but unapplied change:
+[wsl2]
+memory=28GB
+dnsProxy=true
+
+No WSL shutdown/restart was performed.

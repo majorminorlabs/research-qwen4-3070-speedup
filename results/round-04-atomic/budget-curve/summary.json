@@ -1,0 +1,34 @@
+[
+  {
+    "reserve_mib": 256,
+    "ready": true,
+    "returncode": 0,
+    "experts_in_vram": 2501,
+    "experts_total": 10240,
+    "expert_vram": "4.0 GiB"
+  },
+  {
+    "reserve_mib": 512,
+    "ready": true,
+    "returncode": 0,
+    "experts_in_vram": 2343,
+    "experts_total": 10240,
+    "expert_vram": "3.7 GiB"
+  },
+  {
+    "reserve_mib": 768,
+    "ready": true,
+    "returncode": 0,
+    "experts_in_vram": 2186,
+    "experts_total": 10240,
+    "expert_vram": "3.5 GiB"
+  },
+  {
+    "reserve_mib": 1024,
+    "ready": true,
+    "returncode": 0,
+    "experts_in_vram": 2115,
+    "experts_total": 10240,
+    "expert_vram": "3.4 GiB"
+  }
+]

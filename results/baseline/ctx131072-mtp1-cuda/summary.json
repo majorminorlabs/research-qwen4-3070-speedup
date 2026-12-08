@@ -1,0 +1,12 @@
+{
+  "tag": "ctx131072-mtp1-cuda",
+  "ctx": 131072,
+  "mtp": true,
+  "runs_per_prompt": 3,
+  "prompt_sha256": "f6adc4af85b5c248c0992e087fbbc704d0409e91eede869d01374e6b7541d560",
+  "status": "error: RuntimeError('server did not become healthy; exit=1')",
+  "server_exit_code": 1,
+  "peak_gpu_used_mib_sampled": 7843,
+  "peak_server_rss_kib_sampled": 20430400,
+  "results": []
+}

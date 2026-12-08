@@ -1,0 +1,14 @@
+{
+  "tag": "hot-mtp2-64k-q8",
+  "ctx": 65536,
+  "mode": "mtp2",
+  "kv": "q8_0",
+  "threads": 8,
+  "reserve": 512,
+  "prompt_sha256": "f6adc4af85b5c248c0992e087fbbc704d0409e91eede869d01374e6b7541d560",
+  "status": "error: RuntimeError('server did not become healthy; exit=1')",
+  "server_exit_code": 1,
+  "peak_gpu_used_mib_sampled": 224,
+  "peak_server_rss_kib_sampled": 195184,
+  "results": []
+}

@@ -1,0 +1,14 @@
+Trace-only public source checkout:
+- Folder: diagnostic-src-r3
+- Exact commit: aa16847d7c49c1094d076dc8e1cdd2413b485a98
+- Commit subject: hexagon: avoid qf32 branch PHI miscompile in hvx_copy_f32_f16_loop_body (#34016)
+
+The checkout contains examples/eval-callback/eval-callback.cpp, which is the public callback example that prints graph operations and tensor data.
+
+Build attempt:
+cmake -S diagnostic-src-r3 -B diagnostic-src-r3/build -DGGML_CUDA=ON -DGGML_NATIVE=OFF -DCMAKE_BUILD_TYPE=Release -DLLAMA_BUILD_TESTS=OFF -DLLAMA_BUILD_EXAMPLES=ON
+cmake --build diagnostic-src-r3/build --target llama-eval-callback -j4
+
+Result: blocked before configuration because the WSL environment has no Linux cmake executable (`cmake: not found`). A Windows cmake.exe is installed, but it is not a substitute for a Linux/CUDA WSL build and was not used. No trace binary was produced, no baseline binary was replaced, and no approximate trace was synthesized.
+
+Trace validity and expert-ID dump: unavailable because the separate callback build could not be produced.

@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+.venv/
+node_modules/
+*.gguf
+*.safetensors
+*.tar.gz
+*.zip
+diagnostic-src*/
+results/round-04-atomic/engine/
+.DS_Store

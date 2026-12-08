@@ -1,0 +1,14 @@
+Qwen4 CUDA: graphs=0 attention=0 pass=0 mix=0 q5_bf16=0 qfuse=0 group=0
+strata-poly: Qwen4 PLE mmap, 10986 MiB, embedded MTP off
+strata-poly: STRATA_GDN_MMA: prefill through chunked GDN MMA; decode and snapshots unchanged
+strata-poly: STRATA_FATTN: prompt attention through llama.cpp's flash-attention kernel (STRATA_FATTN=0 turns it off)
+strata-poly: STRATA_FDEC: decode attention through the tensor-core decode kernel from 4,096 tokens of context (STRATA_FDEC=0 turns it off)
+Qwen4 CUDA: built-in Qwen4 expert profile (IQ2 calibration)
+strata-poly: the 8380 experts outside VRAM in 13.4 GiB of pinned memory in 69.8 s
+strata-poly: a token's experts the card lacks: 162.8 MiB by the profile, 53.47 ms at 3.2 GB/s; routed on the host, 40 round trips of 79 us, 3.17 ms: routed on the host
+strata-poly: loaded in 102.5 s; 2343 of 10240 routed experts in VRAM (3.7 GiB), 8 CPU threads
+INFO context=65536 expert_slots=2343 expert_cache_mib=3812 pool_workers=8 conversation_cache_mib=0 conversation_cache_slots=4 conversation_cache_min_free_mib=2560 reserve_mib=512 vram_free_mib=510 vram_elastic=1 batch_slots=0 co_read=0 sessions=1 vision_shm=1 bin_tok=1 pinned_tokens=0 pinned_slots=0 engine=0.1.66
+READY 65536 stop
+strata-poly: ready for requests (context 65536); an engine that waits for one uses no CPU
+strata-poly: 0 of 0 prompt tokens were not read again (0.0%); 0 conversations parked in 0 MiB, 0 pushed out; 510 MiB of VRAM free at the end
+strata-poly: the engine ends (exit code 0)
